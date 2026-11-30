@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:20:50.188Z",
+  "updatedAt": "2026-11-30T12:47:10.144Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
@@ -172,56 +172,6 @@
       "ongoing": false,
       "km": 26,
       "url": "https://www.google.com/search?q=CONCERT%20DE%20NO%C3%8BL%20Grignan"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/527b1157-3fc5-3f73-9926-6e9c255fa207",
-      "title": "100% jeux 100% famille",
-      "city": "Chabeuil",
-      "date": "2026-11-28T00:00:00.000Z",
-      "end": "2026-11-29T23:59:59.000Z",
-      "ongoing": true,
-      "km": 60,
-      "url": "https://www.google.com/search?q=100%25%20jeux%20100%25%20famille%20Chabeuil"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/52a9f010-145b-31cc-80eb-d4d9e8b5d314",
-      "title": "Nostradamus & les inventeurs de la Renaissance",
-      "city": "Suze-la-Rousse",
-      "date": "2026-11-04T00:00:00.000Z",
-      "end": "2026-11-29T23:59:59.000Z",
-      "ongoing": true,
-      "km": 34,
-      "url": "https://www.google.com/search?q=Nostradamus%20%26%20les%20inventeurs%20de%20la%20Renaissance%20Suze-la-Rousse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/7f231f5a-561a-3a5a-b2e2-7c32622c44b7",
-      "title": "Medieval Christmas Market",
-      "city": "Taulignan",
-      "date": "2026-11-28T00:00:00.000Z",
-      "end": "2026-11-29T23:59:59.000Z",
-      "ongoing": true,
-      "km": 21,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/d187e8b2-674b-3586-822e-a4ddd967a099",
-      "title": "Black Days SolIdaire at the Biscuiterie de Provence!",
-      "city": "Saint-Maurice-sur-Eygues",
-      "date": "2026-11-27T00:00:00.000Z",
-      "end": "2026-11-29T23:59:59.000Z",
-      "ongoing": true,
-      "km": 20,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/f98e672f-8ad6-36fc-81ea-f43115e0aef5",
-      "title": "Distillerie Artisanale Vallon des Lavande",
-      "city": "Montbrun-les-Bains",
-      "date": "2026-09-01T00:00:00.000Z",
-      "end": "2026-11-30T23:59:59.000Z",
-      "ongoing": true,
-      "km": 35,
-      "url": "https://www.google.com/search?q=Distillerie%20Artisanale%20Vallon%20des%20Lavande%20Montbrun-les-Bains"
     },
     {
       "id": "https://data.datatourisme.fr/13/d31aaaa6-5ad4-3b98-a323-4868e371a8cd",
@@ -471,6 +421,56 @@
       "end": "2026-12-31T23:59:59.000Z",
       "ongoing": true,
       "km": 58,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/56a60525-f8ee-3916-a917-c5846479ce13",
+      "title": "A fun digital scavenger hunt with Baludik: On the trail of the Guardians of Valréas",
+      "city": "Valréas",
+      "date": "2026-07-22T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 20,
+      "url": "https://www.google.com/search?q=A%20fun%20digital%20scavenger%20hunt%20with%20Baludik%3A%20On%20the%20trail%20of%20the%20Guardians%20of%20Valr%C3%A9as%20Valr%C3%A9as"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/586968c6-31d6-31ef-8719-abe2aa84d056",
+      "title": "Weekly market",
+      "city": "Châtillon-en-Diois",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 40,
+      "url": "https://vide-greniers.org/evenements/Drome"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/5d57975b-20b5-3f87-8fcd-b51e3d5dd0cc",
+      "title": "Marché provençal",
+      "city": "Aubignan",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 36,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/5f6d8f13-3a96-3f97-827b-fb7e98e7a07d",
+      "title": "Weekly market",
+      "city": "Mormoiron",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 35,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/60e2d291-c555-3470-9078-b349f72c92c4",
+      "title": "Weekly market at Sault",
+      "city": "Sault",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 35,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
     }
   ]
