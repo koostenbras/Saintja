@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:47:10.144Z",
+  "updatedAt": "2026-12-01T20:15:30.159Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
@@ -74,6 +74,16 @@
       "url": "https://www.google.com/search?q=Cancale%20Oysters%20at%20Corazon%20Dieulefit"
     },
     {
+      "id": "https://data.datatourisme.fr/13/8ddd65cf-8318-38e7-bf9a-0b9428271cab",
+      "title": "Crest s'Illumine - Repas de Noël des Aînés",
+      "city": "Crest",
+      "date": "2026-12-11T00:00:00.000Z",
+      "end": "2026-12-11T23:59:59.000Z",
+      "ongoing": false,
+      "km": 42,
+      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Repas%20de%20No%C3%ABl%20des%20A%C3%AEn%C3%A9s%20Crest"
+    },
+    {
       "id": "https://data.datatourisme.fr/13/608bf074-23a3-3e93-9c06-ba1a3aa792ec",
       "title": "Grignan in Lights: Fireworks",
       "city": "Grignan",
@@ -124,14 +134,54 @@
       "url": "https://www.google.com/search?q=Candlelight%20-%20Candlelight%20Concert%3A%20Christmas%20Music%20Avignon"
     },
     {
-      "id": "https://data.datatourisme.fr/13/62ffe9d1-a3d7-39f3-8eb7-c699c700bb9d",
-      "title": "Contes Anciens de Noël",
+      "id": "https://data.datatourisme.fr/13/fa555871-8428-3d49-9f7b-2305e6c2cc67",
+      "title": "Crest s'Illumine - Choeur de Noël du Jazz à l'âme",
+      "city": "Crest",
+      "date": "2026-12-13T00:00:00.000Z",
+      "end": "2026-12-13T23:59:59.000Z",
+      "ongoing": false,
+      "km": 42,
+      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Choeur%20de%20No%C3%ABl%20du%20Jazz%20%C3%A0%20l'%C3%A2me%20Crest"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/49b0d972-7b10-3708-a150-7c66c6da5ccc",
+      "title": "Crest s'Illumine - Spectacle Mono et les voleur",
       "city": "Crest",
       "date": "2026-12-16T00:00:00.000Z",
       "end": "2026-12-16T23:59:59.000Z",
       "ongoing": false,
       "km": 42,
-      "url": "https://www.google.com/search?q=Contes%20Anciens%20de%20No%C3%ABl%20Crest"
+      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Spectacle%20Mono%20et%20les%20voleur%20Crest"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/62ffe9d1-a3d7-39f3-8eb7-c699c700bb9d",
+      "title": "Crest Lights Up - Ancient Christmas Tales",
+      "city": "Crest",
+      "date": "2026-12-16T00:00:00.000Z",
+      "end": "2026-12-16T23:59:59.000Z",
+      "ongoing": false,
+      "km": 42,
+      "url": "https://www.google.com/search?q=Crest%20Lights%20Up%20-%20Ancient%20Christmas%20Tales%20Crest"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/a255c130-7e95-3a80-bae7-2e04a0e90b9b",
+      "title": "Crest s'Illumine - Gala de danse",
+      "city": "Crest",
+      "date": "2026-12-18T00:00:00.000Z",
+      "end": "2026-12-18T23:59:59.000Z",
+      "ongoing": false,
+      "km": 42,
+      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Gala%20de%20danse%20Crest"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/a5cd48b7-af4a-3ade-91b1-294b9cc1bb60",
+      "title": "Crest s'Illumine - Portes ouvertes d'Ateliers d'Artistes",
+      "city": "Crest",
+      "date": "2026-12-18T00:00:00.000Z",
+      "end": "2026-12-19T23:59:59.000Z",
+      "ongoing": false,
+      "km": 42,
+      "url": "https://vide-greniers.org/evenements/Drome"
     },
     {
       "id": "https://data.datatourisme.fr/13/676fe6e0-22fc-3358-afd4-c08bb34706a3",
@@ -154,6 +204,16 @@
       "url": "https://www.google.com/search?q=The%20Palace%20of%20Ice%20Avignon"
     },
     {
+      "id": "https://data.datatourisme.fr/13/f73339c8-45b3-36ce-be67-fe203289d67a",
+      "title": "Crest s'Illumine - Cinéma l'Eden spectacle et projection",
+      "city": "Crest",
+      "date": "2026-12-20T00:00:00.000Z",
+      "end": "2026-12-20T23:59:59.000Z",
+      "ongoing": false,
+      "km": 42,
+      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Cin%C3%A9ma%20l'Eden%20spectacle%20et%20projection%20Crest"
+    },
+    {
       "id": "https://data.datatourisme.fr/13/ecb7109e-dc6a-3838-b0c2-1c1efee4f8c4",
       "title": "The Odyssée Sonore",
       "city": "Orange",
@@ -172,6 +232,26 @@
       "ongoing": false,
       "km": 26,
       "url": "https://www.google.com/search?q=CONCERT%20DE%20NO%C3%8BL%20Grignan"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/f530de01-8b94-3c59-9600-0e298ebeac95",
+      "title": "Russian New Year's Eve at La Belle Etoile Bed and Breakfast",
+      "city": "Autichamp",
+      "date": "2026-12-31T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": false,
+      "km": 40,
+      "url": "https://www.google.com/search?q=Russian%20New%20Year's%20Eve%20at%20La%20Belle%20Etoile%20Bed%20and%20Breakfast%20Autichamp"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/fde41fd8-9a01-3173-a960-2b9d2960ac48",
+      "title": "Crest s'Illumine - Réveillon du nouvel-an 2027",
+      "city": "Crest",
+      "date": "2026-12-31T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": false,
+      "km": 42,
+      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20R%C3%A9veillon%20du%20nouvel-an%202027%20Crest"
     },
     {
       "id": "https://data.datatourisme.fr/13/d31aaaa6-5ad4-3b98-a323-4868e371a8cd",
