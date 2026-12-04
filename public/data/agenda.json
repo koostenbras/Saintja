@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:26:08.599Z",
+  "updatedAt": "2026-12-04T03:48:03.415Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
@@ -72,16 +72,6 @@
       "ongoing": false,
       "km": 21,
       "url": "https://www.google.com/search?q=Cancale%20Oysters%20at%20Corazon%20Dieulefit"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/8ddd65cf-8318-38e7-bf9a-0b9428271cab",
-      "title": "Crest s'Illumine - Repas de Noël des Aînés",
-      "city": "Crest",
-      "date": "2026-12-11T00:00:00.000Z",
-      "end": "2026-12-11T23:59:59.000Z",
-      "ongoing": false,
-      "km": 42,
-      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Repas%20de%20No%C3%ABl%20des%20A%C3%AEn%C3%A9s%20Crest"
     },
     {
       "id": "https://data.datatourisme.fr/13/608bf074-23a3-3e93-9c06-ba1a3aa792ec",
