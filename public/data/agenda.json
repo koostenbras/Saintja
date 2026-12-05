@@ -1,28 +1,8 @@
 {
-  "updatedAt": "2026-12-04T03:48:03.415Z",
+  "updatedAt": "2026-12-05T11:24:38.745Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
-    {
-      "id": "https://data.datatourisme.fr/13/10c4d040-e0e8-3b08-ace0-c1fd5bfdb647",
-      "title": "La Mirande Christmas market",
-      "city": "Avignon",
-      "date": "2026-12-04T00:00:00.000Z",
-      "end": "2026-12-06T23:59:59.000Z",
-      "ongoing": false,
-      "km": 59,
-      "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/56e1711b-d979-3feb-a4cd-4226882680e1",
-      "title": "Grangeneuve’s Gourmet Christmas",
-      "city": "Roussas",
-      "date": "2026-12-04T00:00:00.000Z",
-      "end": "2026-12-04T23:59:59.000Z",
-      "ongoing": false,
-      "km": 37,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
     {
       "id": "https://data.datatourisme.fr/13/341a679a-222d-39bc-9847-de2fca348351",
       "title": "Special Evening Event: \"It's Christmas Before Its Time!\"",
@@ -42,6 +22,16 @@
       "ongoing": false,
       "km": 26,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/56e1711b-d979-3feb-a4cd-4226882680e1",
+      "title": "Grangeneuve’s Gourmet Christmas",
+      "city": "Roussas",
+      "date": "2026-12-05T00:00:00.000Z",
+      "end": "2026-12-05T23:59:59.000Z",
+      "ongoing": false,
+      "km": 37,
+      "url": "https://vide-greniers.org/evenements/Drome"
     },
     {
       "id": "https://data.datatourisme.fr/13/5fdb26db-47c3-3150-9609-d7f67683a2f2",
@@ -242,6 +232,16 @@
       "ongoing": false,
       "km": 42,
       "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20R%C3%A9veillon%20du%20nouvel-an%202027%20Crest"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/10c4d040-e0e8-3b08-ace0-c1fd5bfdb647",
+      "title": "La Mirande Christmas market",
+      "city": "Avignon",
+      "date": "2026-12-04T00:00:00.000Z",
+      "end": "2026-12-06T23:59:59.000Z",
+      "ongoing": true,
+      "km": 59,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
     },
     {
       "id": "https://data.datatourisme.fr/13/d31aaaa6-5ad4-3b98-a323-4868e371a8cd",
@@ -527,16 +527,6 @@
       "id": "https://data.datatourisme.fr/13/5f6d8f13-3a96-3f97-827b-fb7e98e7a07d",
       "title": "Weekly market",
       "city": "Mormoiron",
-      "date": "2026-01-01T00:00:00.000Z",
-      "end": "2026-12-31T23:59:59.000Z",
-      "ongoing": true,
-      "km": 35,
-      "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/60e2d291-c555-3470-9078-b349f72c92c4",
-      "title": "Weekly market at Sault",
-      "city": "Sault",
       "date": "2026-01-01T00:00:00.000Z",
       "end": "2026-12-31T23:59:59.000Z",
       "ongoing": true,
