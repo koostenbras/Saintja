@@ -1,47 +1,17 @@
 {
-  "updatedAt": "2026-12-05T11:24:38.745Z",
+  "updatedAt": "2026-12-06T11:16:12.239Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
     {
-      "id": "https://data.datatourisme.fr/13/341a679a-222d-39bc-9847-de2fca348351",
-      "title": "Special Evening Event: \"It's Christmas Before Its Time!\"",
-      "city": "Grignan",
-      "date": "2026-12-05T00:00:00.000Z",
-      "end": "2026-12-05T23:59:59.000Z",
-      "ongoing": false,
-      "km": 26,
-      "url": "https://www.google.com/search?q=Special%20Evening%20Event%3A%20%22It's%20Christmas%20Before%20Its%20Time!%22%20Grignan"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/493fa7a4-06a2-36ef-b56e-77c921c26740",
-      "title": "Truffle ban at Richerenches",
-      "city": "Richerenches",
-      "date": "2026-12-05T00:00:00.000Z",
-      "end": "2026-12-05T23:59:59.000Z",
-      "ongoing": false,
-      "km": 26,
-      "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
       "id": "https://data.datatourisme.fr/13/56e1711b-d979-3feb-a4cd-4226882680e1",
       "title": "Grangeneuve’s Gourmet Christmas",
       "city": "Roussas",
-      "date": "2026-12-05T00:00:00.000Z",
-      "end": "2026-12-05T23:59:59.000Z",
+      "date": "2026-12-06T00:00:00.000Z",
+      "end": "2026-12-06T23:59:59.000Z",
       "ongoing": false,
       "km": 37,
       "url": "https://vide-greniers.org/evenements/Drome"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/5fdb26db-47c3-3150-9609-d7f67683a2f2",
-      "title": "Atelier de cuisine",
-      "city": "Crest",
-      "date": "2026-12-05T00:00:00.000Z",
-      "end": "2026-12-05T23:59:59.000Z",
-      "ongoing": false,
-      "km": 42,
-      "url": "https://www.google.com/search?q=Atelier%20de%20cuisine%20Crest"
     },
     {
       "id": "https://data.datatourisme.fr/13/55555290-9fb9-3f77-8586-3869b393d926",
