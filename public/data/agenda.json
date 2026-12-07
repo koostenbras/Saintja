@@ -1,18 +1,8 @@
 {
-  "updatedAt": "2026-12-06T11:16:12.239Z",
+  "updatedAt": "2026-12-07T12:30:24.205Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
-    {
-      "id": "https://data.datatourisme.fr/13/56e1711b-d979-3feb-a4cd-4226882680e1",
-      "title": "Grangeneuve’s Gourmet Christmas",
-      "city": "Roussas",
-      "date": "2026-12-06T00:00:00.000Z",
-      "end": "2026-12-06T23:59:59.000Z",
-      "ongoing": false,
-      "km": 37,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
     {
       "id": "https://data.datatourisme.fr/13/55555290-9fb9-3f77-8586-3869b393d926",
       "title": "Christmas Market",
@@ -82,6 +72,16 @@
       "ongoing": false,
       "km": 59,
       "url": "https://www.google.com/search?q=Candlelight%20-%20Candlelight%20Concert%3A%20Christmas%20Music%20Avignon"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/a595129b-70fb-3358-a852-2b7b51bff5ad",
+      "title": "The Three Low Masses by Alphonse Daudet",
+      "city": "Piégon",
+      "date": "2026-12-13T00:00:00.000Z",
+      "end": "2026-12-13T23:59:59.000Z",
+      "ongoing": false,
+      "km": 13,
+      "url": "https://www.google.com/search?q=The%20Three%20Low%20Masses%20by%20Alphonse%20Daudet%20Pi%C3%A9gon"
     },
     {
       "id": "https://data.datatourisme.fr/13/fa555871-8428-3d49-9f7b-2305e6c2cc67",
@@ -202,26 +202,6 @@
       "ongoing": false,
       "km": 42,
       "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20R%C3%A9veillon%20du%20nouvel-an%202027%20Crest"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/10c4d040-e0e8-3b08-ace0-c1fd5bfdb647",
-      "title": "La Mirande Christmas market",
-      "city": "Avignon",
-      "date": "2026-12-04T00:00:00.000Z",
-      "end": "2026-12-06T23:59:59.000Z",
-      "ongoing": true,
-      "km": 59,
-      "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/d31aaaa6-5ad4-3b98-a323-4868e371a8cd",
-      "title": "Relatum: Lee Ufan at the Palais des Papes",
-      "city": "Avignon",
-      "date": "2026-11-02T00:00:00.000Z",
-      "end": "2026-12-06T23:59:59.000Z",
-      "ongoing": true,
-      "km": 59,
-      "url": "https://www.google.com/search?q=Relatum%3A%20Lee%20Ufan%20at%20the%20Palais%20des%20Papes%20Avignon"
     },
     {
       "id": "https://data.datatourisme.fr/13/1de94095-980b-3643-951d-55c1ede7c44a",
@@ -501,6 +481,26 @@
       "end": "2026-12-31T23:59:59.000Z",
       "ongoing": true,
       "km": 35,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/60e2d291-c555-3470-9078-b349f72c92c4",
+      "title": "Weekly market at Sault",
+      "city": "Sault",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 35,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/636b4473-cc64-3b06-b728-81c5f85a5930",
+      "title": "Weekly Market at Roussilon",
+      "city": "Roussillon",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 54,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
     }
   ]
