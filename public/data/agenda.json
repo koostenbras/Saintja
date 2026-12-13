@@ -1,68 +1,8 @@
 {
-  "updatedAt": "2026-12-12T17:37:05.900Z",
+  "updatedAt": "2026-12-13T16:55:31.092Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
-    {
-      "id": "https://data.datatourisme.fr/13/55555290-9fb9-3f77-8586-3869b393d926",
-      "title": "Christmas Market",
-      "city": "Visan",
-      "date": "2026-12-12T00:00:00.000Z",
-      "end": "2026-12-12T23:59:59.000Z",
-      "ongoing": false,
-      "km": 24,
-      "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/608bf074-23a3-3e93-9c06-ba1a3aa792ec",
-      "title": "Grignan in Lights: Fireworks",
-      "city": "Grignan",
-      "date": "2026-12-12T00:00:00.000Z",
-      "end": "2026-12-12T23:59:59.000Z",
-      "ongoing": false,
-      "km": 27,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/91a20b87-479d-380d-8438-f21776bd9503",
-      "title": "Grignan in lights",
-      "city": "Grignan",
-      "date": "2026-12-12T00:00:00.000Z",
-      "end": "2026-12-12T23:59:59.000Z",
-      "ongoing": false,
-      "km": 26,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/b729d076-5d2d-3425-a1c9-596705d10106",
-      "title": "Grignan in Lights: Christmas Market",
-      "city": "Grignan",
-      "date": "2026-12-12T00:00:00.000Z",
-      "end": "2026-12-12T23:59:59.000Z",
-      "ongoing": false,
-      "km": 27,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/c0ec71fc-527c-3e35-9892-c23f8f7bda90",
-      "title": "Experience the magic of Christmas at an artisanal chocolate shop",
-      "city": "Beaufort-sur-Gervanne",
-      "date": "2026-12-12T00:00:00.000Z",
-      "end": "2026-12-12T23:59:59.000Z",
-      "ongoing": false,
-      "km": 44,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/e9591309-123c-3282-bd5e-d39f2bf14db1",
-      "title": "Candlelight - Candlelight Concert: Christmas Music",
-      "city": "Avignon",
-      "date": "2026-12-12T00:00:00.000Z",
-      "end": "2026-12-12T23:59:59.000Z",
-      "ongoing": false,
-      "km": 59,
-      "url": "https://www.google.com/search?q=Candlelight%20-%20Candlelight%20Concert%3A%20Christmas%20Music%20Avignon"
-    },
     {
       "id": "https://data.datatourisme.fr/13/a595129b-70fb-3358-a852-2b7b51bff5ad",
       "title": "The Three Low Masses by Alphonse Daudet",
@@ -144,6 +84,16 @@
       "url": "https://www.google.com/search?q=The%20Palace%20of%20Ice%20Avignon"
     },
     {
+      "id": "https://data.datatourisme.fr/13/da78422a-35ec-31e6-aeca-2cb04119beca",
+      "title": "A Day of Discovery and Sharing Focused on Strategy Games",
+      "city": "Saou",
+      "date": "2026-12-20T00:00:00.000Z",
+      "end": "2026-12-20T23:59:59.000Z",
+      "ongoing": false,
+      "km": 32,
+      "url": "https://www.google.com/search?q=A%20Day%20of%20Discovery%20and%20Sharing%20Focused%20on%20Strategy%20Games%20Saou"
+    },
+    {
       "id": "https://data.datatourisme.fr/13/f73339c8-45b3-36ce-be67-fe203289d67a",
       "title": "Crest s'Illumine - Cinéma l'Eden spectacle et projection",
       "city": "Crest",
@@ -192,16 +142,6 @@
       "ongoing": false,
       "km": 42,
       "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20R%C3%A9veillon%20du%20nouvel-an%202027%20Crest"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/631c2025-9f82-332d-89ea-2d62d5825269",
-      "title": "Cancale Oysters at Corazon",
-      "city": "Dieulefit",
-      "date": "2026-12-11T00:00:00.000Z",
-      "end": "2026-12-12T23:59:59.000Z",
-      "ongoing": true,
-      "km": 21,
-      "url": "https://www.google.com/search?q=Cancale%20Oysters%20at%20Corazon%20Dieulefit"
     },
     {
       "id": "https://data.datatourisme.fr/13/1de94095-980b-3643-951d-55c1ede7c44a",
@@ -491,6 +431,16 @@
       "end": "2026-12-31T23:59:59.000Z",
       "ongoing": true,
       "km": 35,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/636b4473-cc64-3b06-b728-81c5f85a5930",
+      "title": "Weekly Market at Roussilon",
+      "city": "Roussillon",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 54,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
     }
   ]
