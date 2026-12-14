@@ -1,28 +1,8 @@
 {
-  "updatedAt": "2026-12-13T16:55:31.092Z",
+  "updatedAt": "2026-12-14T18:18:25.530Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
-    {
-      "id": "https://data.datatourisme.fr/13/a595129b-70fb-3358-a852-2b7b51bff5ad",
-      "title": "The Three Low Masses by Alphonse Daudet",
-      "city": "Piégon",
-      "date": "2026-12-13T00:00:00.000Z",
-      "end": "2026-12-13T23:59:59.000Z",
-      "ongoing": false,
-      "km": 13,
-      "url": "https://www.google.com/search?q=The%20Three%20Low%20Masses%20by%20Alphonse%20Daudet%20Pi%C3%A9gon"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/fa555871-8428-3d49-9f7b-2305e6c2cc67",
-      "title": "Crest s'Illumine - Choeur de Noël du Jazz à l'âme",
-      "city": "Crest",
-      "date": "2026-12-13T00:00:00.000Z",
-      "end": "2026-12-13T23:59:59.000Z",
-      "ongoing": false,
-      "km": 42,
-      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Choeur%20de%20No%C3%ABl%20du%20Jazz%20%C3%A0%20l'%C3%A2me%20Crest"
-    },
     {
       "id": "https://data.datatourisme.fr/13/49b0d972-7b10-3708-a150-7c66c6da5ccc",
       "title": "Crest s'Illumine - Spectacle Mono et les voleur",
