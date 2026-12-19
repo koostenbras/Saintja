@@ -1,28 +1,8 @@
 {
-  "updatedAt": "2026-12-18T09:02:33.052Z",
+  "updatedAt": "2026-12-19T08:49:46.669Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
-    {
-      "id": "https://data.datatourisme.fr/13/a255c130-7e95-3a80-bae7-2e04a0e90b9b",
-      "title": "Crest s'Illumine - Gala de danse",
-      "city": "Crest",
-      "date": "2026-12-18T00:00:00.000Z",
-      "end": "2026-12-18T23:59:59.000Z",
-      "ongoing": false,
-      "km": 42,
-      "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Gala%20de%20danse%20Crest"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/a5cd48b7-af4a-3ade-91b1-294b9cc1bb60",
-      "title": "Crest s'Illumine - Portes ouvertes d'Ateliers d'Artistes",
-      "city": "Crest",
-      "date": "2026-12-18T00:00:00.000Z",
-      "end": "2026-12-19T23:59:59.000Z",
-      "ongoing": false,
-      "km": 42,
-      "url": "https://vide-greniers.org/evenements/Drome"
-    },
     {
       "id": "https://data.datatourisme.fr/13/62ffe9d1-a3d7-39f3-8eb7-c699c700bb9d",
       "title": "Crest Lights Up - Ancient Christmas Tales",
@@ -32,26 +12,6 @@
       "ongoing": false,
       "km": 42,
       "url": "https://www.google.com/search?q=Crest%20Lights%20Up%20-%20Ancient%20Christmas%20Tales%20Crest"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/676fe6e0-22fc-3358-afd4-c08bb34706a3",
-      "title": "Madame de Sévigné's Christmas",
-      "city": "Grignan",
-      "date": "2026-12-19T00:00:00.000Z",
-      "end": "2026-12-18T23:59:59.000Z",
-      "ongoing": false,
-      "km": 26,
-      "url": "https://www.google.com/search?q=Madame%20de%20S%C3%A9vign%C3%A9's%20Christmas%20Grignan"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/ce348bf5-e80b-384a-9ddc-a00241239703",
-      "title": "The Palace of Ice",
-      "city": "Avignon",
-      "date": "2026-12-19T00:00:00.000Z",
-      "end": "2026-12-18T23:59:59.000Z",
-      "ongoing": false,
-      "km": 59,
-      "url": "https://www.google.com/search?q=The%20Palace%20of%20Ice%20Avignon"
     },
     {
       "id": "https://data.datatourisme.fr/13/da78422a-35ec-31e6-aeca-2cb04119beca",
@@ -72,6 +32,16 @@
       "ongoing": false,
       "km": 42,
       "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20Cin%C3%A9ma%20l'Eden%20spectacle%20et%20projection%20Crest"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/ce348bf5-e80b-384a-9ddc-a00241239703",
+      "title": "The Palace of Ice",
+      "city": "Avignon",
+      "date": "2026-12-25T00:00:00.000Z",
+      "end": "2026-12-24T23:59:59.000Z",
+      "ongoing": false,
+      "km": 59,
+      "url": "https://www.google.com/search?q=The%20Palace%20of%20Ice%20Avignon"
     },
     {
       "id": "https://data.datatourisme.fr/13/ecb7109e-dc6a-3838-b0c2-1c1efee4f8c4",
@@ -112,6 +82,26 @@
       "ongoing": false,
       "km": 42,
       "url": "https://www.google.com/search?q=Crest%20s'Illumine%20-%20R%C3%A9veillon%20du%20nouvel-an%202027%20Crest"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/0a928704-4720-382f-8d6b-35c040a4b048",
+      "title": "First Brunch of the Year",
+      "city": "Saou",
+      "date": "2027-01-01T00:00:00.000Z",
+      "end": "2027-01-01T23:59:59.000Z",
+      "ongoing": false,
+      "km": 32,
+      "url": "https://www.google.com/search?q=First%20Brunch%20of%20the%20Year%20Saou"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/a5cd48b7-af4a-3ade-91b1-294b9cc1bb60",
+      "title": "Crest s'Illumine - Portes ouvertes d'Ateliers d'Artistes",
+      "city": "Crest",
+      "date": "2026-12-18T00:00:00.000Z",
+      "end": "2026-12-19T23:59:59.000Z",
+      "ongoing": true,
+      "km": 42,
+      "url": "https://vide-greniers.org/evenements/Drome"
     },
     {
       "id": "https://data.datatourisme.fr/13/1de94095-980b-3643-951d-55c1ede7c44a",
@@ -401,16 +391,6 @@
       "end": "2026-12-31T23:59:59.000Z",
       "ongoing": true,
       "km": 35,
-      "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/636b4473-cc64-3b06-b728-81c5f85a5930",
-      "title": "Weekly Market at Roussilon",
-      "city": "Roussillon",
-      "date": "2026-01-01T00:00:00.000Z",
-      "end": "2026-12-31T23:59:59.000Z",
-      "ongoing": true,
-      "km": 54,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
     }
   ]
