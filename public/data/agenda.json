@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-21T09:57:57.799Z",
+  "updatedAt": "2026-12-22T09:45:03.620Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
+    {
+      "id": "https://data.datatourisme.fr/13/3c255303-a04b-3288-ac3e-86aa9494b007",
+      "title": "Avignon Celebrates Christmas",
+      "city": "Avignon",
+      "date": "2026-11-28T00:00:00.000Z",
+      "end": "2027-01-03T23:59:59.000Z",
+      "ongoing": true,
+      "km": 59,
+      "url": "https://www.google.com/search?q=Avignon%20Celebrates%20Christmas%20Avignon"
+    },
     {
       "id": "https://data.datatourisme.fr/13/474e560a-ae9a-35eb-b993-f52ecd78852c",
       "title": "Madame de Sévigné's Grand Christmas",
