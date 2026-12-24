@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:27:05.923Z",
+  "updatedAt": "2026-12-24T09:43:47.635Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
@@ -324,16 +324,6 @@
       "url": "https://vide-greniers.org/evenements/Vaucluse"
     },
     {
-      "id": "https://data.datatourisme.fr/13/4a086bf5-757c-359a-b380-fe27ae369abb",
-      "title": "Jeu de piste numérique et ludique : Voyagez avec Madame de Sévigné : de Donzère à Grignan",
-      "city": "Donzère",
-      "date": "2026-04-07T00:00:00.000Z",
-      "end": "2026-12-31T23:59:59.000Z",
-      "ongoing": true,
-      "km": 43,
-      "url": "https://www.google.com/search?q=Jeu%20de%20piste%20num%C3%A9rique%20et%20ludique%20%3A%20Voyagez%20avec%20Madame%20de%20S%C3%A9vign%C3%A9%20%3A%20de%20Donz%C3%A8re%20%C3%A0%20Grignan%20Donz%C3%A8re"
-    },
-    {
       "id": "https://data.datatourisme.fr/13/4b35d524-6258-3a6a-8ab4-56c98fe4e0eb",
       "title": "Madame de Sévigné and the oath of Réauville",
       "city": "Réauville",
@@ -352,16 +342,6 @@
       "ongoing": true,
       "km": 58,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/56a60525-f8ee-3916-a917-c5846479ce13",
-      "title": "A fun digital scavenger hunt with Baludik: On the trail of the Guardians of Valréas",
-      "city": "Valréas",
-      "date": "2026-07-22T00:00:00.000Z",
-      "end": "2026-12-31T23:59:59.000Z",
-      "ongoing": true,
-      "km": 20,
-      "url": "https://www.google.com/search?q=A%20fun%20digital%20scavenger%20hunt%20with%20Baludik%3A%20On%20the%20trail%20of%20the%20Guardians%20of%20Valr%C3%A9as%20Valr%C3%A9as"
     },
     {
       "id": "https://data.datatourisme.fr/13/586968c6-31d6-31ef-8719-abe2aa84d056",
@@ -421,6 +401,26 @@
       "end": "2026-12-31T23:59:59.000Z",
       "ongoing": true,
       "km": 22,
+      "url": "https://vide-greniers.org/evenements/Drome"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/6801a55d-02cb-369b-947e-5a3743be996e",
+      "title": "Marché de Caumont-sur-Durance",
+      "city": "Caumont-sur-Durance",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 59,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/69580446-ed4c-3a7f-95b6-7e2816f7203a",
+      "title": "weekly market",
+      "city": "Pierrelatte",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 43,
       "url": "https://vide-greniers.org/evenements/Drome"
     }
   ]
