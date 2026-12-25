@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-24T09:43:47.635Z",
+  "updatedAt": "2026-12-25T09:45:54.625Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
+    {
+      "id": "https://data.datatourisme.fr/13/ce348bf5-e80b-384a-9ddc-a00241239703",
+      "title": "The Palace of Ice",
+      "city": "Avignon",
+      "date": "2026-12-25T00:00:00.000Z",
+      "end": "2026-12-25T23:59:59.000Z",
+      "ongoing": false,
+      "km": 59,
+      "url": "https://www.google.com/search?q=The%20Palace%20of%20Ice%20Avignon"
+    },
     {
       "id": "https://data.datatourisme.fr/13/ecb7109e-dc6a-3838-b0c2-1c1efee4f8c4",
       "title": "The Odyssée Sonore",
@@ -122,16 +132,6 @@
       "ongoing": false,
       "km": 58,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/ce348bf5-e80b-384a-9ddc-a00241239703",
-      "title": "The Palace of Ice",
-      "city": "Avignon",
-      "date": "2026-12-19T00:00:00.000Z",
-      "end": "2026-12-24T23:59:59.000Z",
-      "ongoing": true,
-      "km": 59,
-      "url": "https://www.google.com/search?q=The%20Palace%20of%20Ice%20Avignon"
     },
     {
       "id": "https://data.datatourisme.fr/13/072298a4-76de-360b-8841-8317c9e93df5",
@@ -422,6 +422,16 @@
       "ongoing": true,
       "km": 43,
       "url": "https://vide-greniers.org/evenements/Drome"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/6ae57be8-ee18-3b6f-86bc-3d81c4a97772",
+      "title": "Weekly market in Villes sur Auzon",
+      "city": "Villes-sur-Auzon",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 36,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
     }
   ]
 }
