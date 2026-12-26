@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:45:54.625Z",
+  "updatedAt": "2026-12-26T09:18:09.629Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
@@ -7,8 +7,8 @@
       "id": "https://data.datatourisme.fr/13/ce348bf5-e80b-384a-9ddc-a00241239703",
       "title": "The Palace of Ice",
       "city": "Avignon",
-      "date": "2026-12-25T00:00:00.000Z",
-      "end": "2026-12-25T23:59:59.000Z",
+      "date": "2026-12-26T00:00:00.000Z",
+      "end": "2027-01-03T23:59:59.000Z",
       "ongoing": false,
       "km": 59,
       "url": "https://www.google.com/search?q=The%20Palace%20of%20Ice%20Avignon"
