@@ -1,18 +1,8 @@
 {
-  "updatedAt": "2026-12-27T09:43:36.053Z",
+  "updatedAt": "2026-12-28T10:43:11.495Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
-    {
-      "id": "https://data.datatourisme.fr/13/72647ba0-bc5d-35ab-a85c-81a19a459f94",
-      "title": "CONCERT DE NOËL",
-      "city": "Grignan",
-      "date": "2026-12-27T00:00:00.000Z",
-      "end": "2026-12-27T23:59:59.000Z",
-      "ongoing": false,
-      "km": 26,
-      "url": "https://www.google.com/search?q=CONCERT%20DE%20NO%C3%8BL%20Grignan"
-    },
     {
       "id": "https://data.datatourisme.fr/13/f530de01-8b94-3c59-9600-0e298ebeac95",
       "title": "Russian New Year's Eve at La Belle Etoile Bed and Breakfast",
@@ -110,16 +100,6 @@
       "date": "2027-01-22T00:00:00.000Z",
       "end": "2027-01-24T23:59:59.000Z",
       "ongoing": false,
-      "km": 58,
-      "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/072298a4-76de-360b-8841-8317c9e93df5",
-      "title": "Sunday morning farmer's market at Coustellet",
-      "city": "Maubec",
-      "date": "2026-03-29T00:00:00.000Z",
-      "end": "2026-12-27T23:59:59.000Z",
-      "ongoing": true,
       "km": 58,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
     },
@@ -412,6 +392,16 @@
       "ongoing": true,
       "km": 43,
       "url": "https://vide-greniers.org/evenements/Drome"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/6ae57be8-ee18-3b6f-86bc-3d81c4a97772",
+      "title": "Weekly market in Villes sur Auzon",
+      "city": "Villes-sur-Auzon",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 36,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
     }
   ]
 }
