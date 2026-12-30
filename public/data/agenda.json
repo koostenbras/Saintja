@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:19:32.577Z",
+  "updatedAt": "2026-12-30T10:11:29.016Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
@@ -102,16 +102,6 @@
       "ongoing": false,
       "km": 58,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/ecb7109e-dc6a-3838-b0c2-1c1efee4f8c4",
-      "title": "The Odyssée Sonore",
-      "city": "Orange",
-      "date": "2026-12-26T00:00:00.000Z",
-      "end": "2026-12-29T23:59:59.000Z",
-      "ongoing": true,
-      "km": 44,
-      "url": "https://www.google.com/search?q=The%20Odyss%C3%A9e%20Sonore%20Orange"
     },
     {
       "id": "https://data.datatourisme.fr/13/87e55671-8d99-3fb4-be26-3a6e30143d0c",
@@ -402,6 +392,16 @@
       "ongoing": true,
       "km": 36,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/6bb4770a-da37-35eb-87cd-b3398aed764a",
+      "title": "Weekly market",
+      "city": "Montségur-sur-Lauzon",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 30,
+      "url": "https://vide-greniers.org/evenements/Drome"
     }
   ]
 }
