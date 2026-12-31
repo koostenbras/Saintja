@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:11:29.016Z",
+  "updatedAt": "2026-12-31T10:02:02.622Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
@@ -102,26 +102,6 @@
       "ongoing": false,
       "km": 58,
       "url": "https://vide-greniers.org/evenements/Vaucluse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/87e55671-8d99-3fb4-be26-3a6e30143d0c",
-      "title": "Le petit naturaliste",
-      "city": "Suze-la-Rousse",
-      "date": "2026-08-31T00:00:00.000Z",
-      "end": "2026-12-30T23:59:59.000Z",
-      "ongoing": true,
-      "km": 34,
-      "url": "https://www.google.com/search?q=Le%20petit%20naturaliste%20Suze-la-Rousse"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/f771a5c8-8afb-39dc-9629-36132712e2c8",
-      "title": "1000 years of history at Suze-la-Rousse",
-      "city": "Suze-la-Rousse",
-      "date": "2026-08-31T00:00:00.000Z",
-      "end": "2026-12-30T23:59:59.000Z",
-      "ongoing": true,
-      "km": 34,
-      "url": "https://www.google.com/search?q=1000%20years%20of%20history%20at%20Suze-la-Rousse%20Suze-la-Rousse"
     },
     {
       "id": "https://data.datatourisme.fr/13/020f3d54-5399-3ce5-892c-285428ac5f60",
@@ -402,6 +382,26 @@
       "ongoing": true,
       "km": 30,
       "url": "https://vide-greniers.org/evenements/Drome"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/6ded93f2-bc75-3795-a3f6-739708b0a8d6",
+      "title": "weekly market",
+      "city": "Suze-la-Rousse",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 33,
+      "url": "https://vide-greniers.org/evenements/Drome"
+    },
+    {
+      "id": "https://data.datatourisme.fr/13/6e805e0f-35ab-32bd-9915-bac444052ac1",
+      "title": "Marché hebdomadaire à Camaret sur Aigues",
+      "city": "Camaret-sur-Aigues",
+      "date": "2026-01-01T00:00:00.000Z",
+      "end": "2026-12-31T23:59:59.000Z",
+      "ongoing": true,
+      "km": 38,
+      "url": "https://vide-greniers.org/evenements/Vaucluse"
     }
   ]
 }
