@@ -1,38 +1,8 @@
 {
-  "updatedAt": "2027-01-01T10:32:44.489Z",
+  "updatedAt": "2027-01-02T09:48:56.260Z",
   "source": "DataTourisme",
   "daysAhead": 30,
   "events": [
-    {
-      "id": "https://data.datatourisme.fr/13/09083e82-8281-3c3d-afe2-1734c202541d",
-      "title": "Brunch the Next Day",
-      "city": "Saou",
-      "date": "2027-01-01T00:00:00.000Z",
-      "end": "2027-01-01T23:59:59.000Z",
-      "ongoing": false,
-      "km": 32,
-      "url": "https://www.google.com/search?q=Brunch%20the%20Next%20Day%20Saou"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/0a928704-4720-382f-8d6b-35c040a4b048",
-      "title": "First Brunch of the Year",
-      "city": "Saou",
-      "date": "2027-01-01T00:00:00.000Z",
-      "end": "2027-01-01T23:59:59.000Z",
-      "ongoing": false,
-      "km": 32,
-      "url": "https://www.google.com/search?q=First%20Brunch%20of%20the%20Year%20Saou"
-    },
-    {
-      "id": "https://data.datatourisme.fr/13/5775069d-5631-3c78-ad9e-8c3add712ee2",
-      "title": "New Year's Concert",
-      "city": "Grignan",
-      "date": "2027-01-01T00:00:00.000Z",
-      "end": "2027-01-01T23:59:59.000Z",
-      "ongoing": false,
-      "km": 26,
-      "url": "https://www.google.com/search?q=New%20Year's%20Concert%20Grignan"
-    },
     {
       "id": "https://data.datatourisme.fr/13/e4be5d13-d0e5-3e14-8647-51450a4ef0b4",
       "title": "Méditations olfactives et sonores",
